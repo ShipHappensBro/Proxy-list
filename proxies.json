@@ -1,5 +1,176 @@
 [
     {
+        "id": 166933,
+        "ip": "218.26.101.226",
+        "port": 53813,
+        "type": "socks4",
+        "country": "CN",
+        "checked_at": "2026-12-02T08:14:33.665222Z",
+        "https": true
+    },
+    {
+        "id": 635707,
+        "ip": "103.135.189.2",
+        "port": 82,
+        "type": "http",
+        "country": "IN",
+        "checked_at": "2026-12-02T08:14:32.324810Z",
+        "https": false
+    },
+    {
+        "id": 163799,
+        "ip": "190.220.25.42",
+        "port": 4153,
+        "type": "socks4",
+        "country": "AR",
+        "checked_at": "2026-12-02T08:13:54.564942Z",
+        "https": true
+    },
+    {
+        "id": 141363,
+        "ip": "67.206.213.202",
+        "port": 3120,
+        "type": "http",
+        "country": "PR",
+        "checked_at": "2026-12-02T08:13:49.453423Z",
+        "https": false
+    },
+    {
+        "id": 642522,
+        "ip": "103.7.120.141",
+        "port": 8080,
+        "type": "http",
+        "country": "BD",
+        "checked_at": "2026-12-02T08:13:28.456642Z",
+        "https": false
+    },
+    {
+        "id": 782440,
+        "ip": "113.161.185.238",
+        "port": 1080,
+        "type": "socks4",
+        "country": "VN",
+        "checked_at": "2026-12-02T08:13:21.047762Z",
+        "https": true
+    },
+    {
+        "id": 207914,
+        "ip": "198.0.198.132",
+        "port": 54321,
+        "type": "socks4",
+        "country": "US",
+        "checked_at": "2026-12-02T08:13:15.999455Z",
+        "https": true
+    },
+    {
+        "id": 664041,
+        "ip": "38.211.24.58",
+        "port": 8080,
+        "type": "http",
+        "country": "ID",
+        "checked_at": "2026-12-02T08:12:58.132766Z",
+        "https": true
+    },
+    {
+        "id": 681007,
+        "ip": "111.119.162.248",
+        "port": 10921,
+        "type": "http",
+        "country": "PK",
+        "checked_at": "2026-12-02T08:12:25.147896Z",
+        "https": true
+    },
+    {
+        "id": 271593,
+        "ip": "187.102.219.64",
+        "port": 999,
+        "type": "http",
+        "country": "AR",
+        "checked_at": "2026-12-02T08:11:01.409200Z",
+        "https": true
+    },
+    {
+        "id": 205541,
+        "ip": "186.248.87.172",
+        "port": 5678,
+        "type": "socks4",
+        "country": "BR",
+        "checked_at": "2026-12-02T08:10:47.475606Z",
+        "https": true
+    },
+    {
+        "id": 282490,
+        "ip": "36.152.150.243",
+        "port": 8081,
+        "type": "http",
+        "country": "CN",
+        "checked_at": "2026-12-02T08:09:24.797363Z",
+        "https": true
+    },
+    {
+        "id": 763594,
+        "ip": "202.59.201.175",
+        "port": 8080,
+        "type": "http",
+        "country": "ID",
+        "checked_at": "2026-12-02T08:08:30.454905Z",
+        "https": false
+    },
+    {
+        "id": 680843,
+        "ip": "111.119.162.248",
+        "port": 10938,
+        "type": "http",
+        "country": "PK",
+        "checked_at": "2026-12-02T08:06:07.536464Z",
+        "https": true
+    },
+    {
+        "id": 273853,
+        "ip": "62.213.13.54",
+        "port": 3128,
+        "type": "http",
+        "country": "RU",
+        "checked_at": "2026-12-02T08:05:58.330453Z",
+        "https": false
+    },
+    {
+        "id": 382404,
+        "ip": "36.111.205.240",
+        "port": 6666,
+        "type": "http",
+        "country": "CN",
+        "checked_at": "2026-12-02T08:04:45.299850Z",
+        "https": true
+    },
+    {
+        "id": 649976,
+        "ip": "213.27.29.153",
+        "port": 51000,
+        "type": "socks5",
+        "country": "RU",
+        "checked_at": "2026-12-02T08:02:45.926506Z",
+        "https": true
+    },
+    {
+        "id": 641595,
+        "ip": "47.80.26.236",
+        "port": 8080,
+        "type": "http",
+        "country": "KR",
+        "checked_at": "2026-12-02T08:02:05.229500Z",
+        "https": false
+    },
+    {
+        "id": 780621,
+        "ip": "162.4.96.92",
+        "port": 2001,
+        "type": "http",
+        "country": "ID",
+        "checked_at": "2026-12-02T08:02:03.454680Z",
+        "https": false
+    },
+    {
         "id": 667710,
         "ip": "103.178.171.61",
         "port": 8080,
@@ -501,87 +672,6 @@
         "type": "http",
         "country": "NG",
         "checked_at": "2026-12-02T07:15:59.455076Z",
-        "https": false
-    },
-    {
-        "id": 667246,
-        "ip": "103.1.50.115",
-        "port": 3125,
-        "type": "http",
-        "country": "ID",
-        "checked_at": "2026-12-02T07:12:26.454818Z",
-        "https": false
-    },
-    {
-        "id": 745471,
-        "ip": "4.144.146.21",
-        "port": 80,
-        "type": "http",
-        "country": "SG",
-        "checked_at": "2026-12-02T07:11:48.262793Z",
-        "https": true
-    },
-    {
-        "id": 137916,
-        "ip": "109.68.189.22",
-        "port": 54643,
-        "type": "socks4",
-        "country": "RU",
-        "checked_at": "2026-12-02T07:11:09.191236Z",
-        "https": true
-    },
-    {
-        "id": 644671,
-        "ip": "177.152.106.74",
-        "port": 1080,
-        "type": "socks4",
-        "country": "BR",
-        "checked_at": "2026-12-02T07:10:13.721047Z",
-        "https": true
-    },
-    {
-        "id": 684826,
-        "ip": "144.24.128.145",
-        "port": 3129,
-        "type": "http",
-        "country": "IN",
-        "checked_at": "2026-12-02T07:07:24.455739Z",
-        "https": false
-    },
-    {
-        "id": 651386,
-        "ip": "34.27.175.41",
-        "port": 443,
-        "type": "http",
-        "country": "US",
-        "checked_at": "2026-12-02T07:04:42.454079Z",
-        "https": false
-    },
-    {
-        "id": 689478,
-        "ip": "103.248.9.69",
-        "port": 80,
-        "type": "socks4",
-        "country": "ID",
-        "checked_at": "2026-12-02T07:04:30.962104Z",
-        "https": false
-    },
-    {
-        "id": 153325,
-        "ip": "222.212.85.149",
-        "port": 5678,
-        "type": "socks4",
-        "country": "CN",
-        "checked_at": "2026-12-02T07:02:46.150918Z",
-        "https": true
-    },
-    {
-        "id": 653206,
-        "ip": "103.68.215.46",
-        "port": 8080,
-        "type": "http",
-        "country": "ID",
-        "checked_at": "2026-12-02T07:01:37.454349Z",
         "https": false
     }
 ]
