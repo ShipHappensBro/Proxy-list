@@ -1,5 +1,32 @@
 [
     {
+        "id": 137916,
+        "ip": "109.68.189.22",
+        "port": 54643,
+        "type": "socks4",
+        "country": "RU",
+        "checked_at": "2026-12-15T12:14:39.276758Z",
+        "https": false
+    },
+    {
+        "id": 681167,
+        "ip": "111.119.162.248",
+        "port": 10920,
+        "type": "http",
+        "country": "PK",
+        "checked_at": "2026-12-15T12:02:44.469846Z",
+        "https": false
+    },
+    {
+        "id": 384618,
+        "ip": "223.70.245.73",
+        "port": 3128,
+        "type": "http",
+        "country": "CN",
+        "checked_at": "2026-12-15T12:02:03.730714Z",
+        "https": true
+    },
+    {
         "id": 679680,
         "ip": "111.119.162.248",
         "port": 10927,
@@ -160,59 +187,5 @@
         "country": "US",
         "checked_at": "2026-12-15T11:17:11.478738Z",
         "https": false
-    },
-    {
-        "id": 780976,
-        "ip": "210.87.124.36",
-        "port": 1111,
-        "type": "http",
-        "country": "ID",
-        "checked_at": "2026-12-15T11:14:30.388071Z",
-        "https": true
-    },
-    {
-        "id": 681459,
-        "ip": "111.119.162.248",
-        "port": 10904,
-        "type": "http",
-        "country": "PK",
-        "checked_at": "2026-12-15T11:11:39.732987Z",
-        "https": true
-    },
-    {
-        "id": 688616,
-        "ip": "144.79.60.26",
-        "port": 3125,
-        "type": "http",
-        "country": "ID",
-        "checked_at": "2026-12-15T11:10:03.652955Z",
-        "https": true
-    },
-    {
-        "id": 385882,
-        "ip": "201.28.86.18",
-        "port": 61804,
-        "type": "http",
-        "country": "BR",
-        "checked_at": "2026-12-15T11:02:28.823467Z",
-        "https": true
-    },
-    {
-        "id": 779857,
-        "ip": "181.143.31.242",
-        "port": 1080,
-        "type": "socks4",
-        "country": "CO",
-        "checked_at": "2026-12-15T11:01:21.489027Z",
-        "https": false
-    },
-    {
-        "id": 755246,
-        "ip": "176.215.179.44",
-        "port": 1080,
-        "type": "socks5",
-        "country": "RU",
-        "checked_at": "2026-12-15T11:00:58.288558Z",
-        "https": true
     }
 ]
