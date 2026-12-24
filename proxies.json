@@ -1,5 +1,14 @@
 [
     {
+        "id": 775269,
+        "ip": "5.78.181.0",
+        "port": 9052,
+        "type": "socks5",
+        "country": "US",
+        "checked_at": "2026-12-24T04:51:42.686920Z",
+        "https": false
+    },
+    {
         "id": 794389,
         "ip": "199.21.78.35",
         "port": 3128,
@@ -52,14 +61,5 @@
         "country": "CO",
         "checked_at": "2026-12-24T04:09:26.465311Z",
         "https": false
-    },
-    {
-        "id": 640912,
-        "ip": "45.26.30.144",
-        "port": 8888,
-        "type": "http",
-        "country": "US",
-        "checked_at": "2026-12-24T03:49:50.346460Z",
-        "https": true
     }
 ]
