@@ -1,5 +1,77 @@
 [
     {
+        "id": 656079,
+        "ip": "34.162.66.109",
+        "port": 443,
+        "type": "http",
+        "country": "US",
+        "checked_at": "2026-12-24T05:59:46.843246Z",
+        "https": true
+    },
+    {
+        "id": 762910,
+        "ip": "203.175.102.169",
+        "port": 3125,
+        "type": "http",
+        "country": "ID",
+        "checked_at": "2026-12-24T05:59:16.606057Z",
+        "https": true
+    },
+    {
+        "id": 583991,
+        "ip": "196.6.115.165",
+        "port": 8080,
+        "type": "http",
+        "country": "ZA",
+        "checked_at": "2026-12-24T05:58:16.894218Z",
+        "https": true
+    },
+    {
+        "id": 493265,
+        "ip": "103.162.63.166",
+        "port": 1111,
+        "type": "http",
+        "country": "ID",
+        "checked_at": "2026-12-24T05:57:45.464552Z",
+        "https": false
+    },
+    {
+        "id": 490571,
+        "ip": "163.61.55.117",
+        "port": 8081,
+        "type": "http",
+        "country": "ID",
+        "checked_at": "2026-12-24T05:56:59.464084Z",
+        "https": false
+    },
+    {
+        "id": 660997,
+        "ip": "89.45.209.131",
+        "port": 8080,
+        "type": "http",
+        "country": "MX",
+        "checked_at": "2026-12-24T05:55:59.465766Z",
+        "https": false
+    },
+    {
+        "id": 668138,
+        "ip": "89.213.106.98",
+        "port": 999,
+        "type": "http",
+        "country": "MX",
+        "checked_at": "2026-12-24T05:55:57.466928Z",
+        "https": false
+    },
+    {
+        "id": 762577,
+        "ip": "141.144.206.124",
+        "port": 1080,
+        "type": "http",
+        "country": "NL",
+        "checked_at": "2026-12-24T05:54:50.108142Z",
+        "https": true
+    },
+    {
         "id": 671804,
         "ip": "188.132.249.107",
         "port": 8080,
@@ -16,14 +88,5 @@
         "country": "PH",
         "checked_at": "2026-12-24T05:20:36.865368Z",
         "https": true
-    },
-    {
-        "id": 775269,
-        "ip": "5.78.181.0",
-        "port": 9052,
-        "type": "socks5",
-        "country": "US",
-        "checked_at": "2026-12-24T04:51:42.686920Z",
-        "https": false
     }
 ]
